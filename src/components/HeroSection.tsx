@@ -2,7 +2,7 @@ import React, { useRef, useState } from 'react';
 import { motion, useReducedMotion, useScroll, useTransform } from 'motion/react';
 import { ArrowDown, ArrowRight, Wrench } from 'lucide-react';
 import { BrandLogo } from './BrandLogo';
-import { BUSINESS_INFO, HERO_IMAGE } from '../data/servicesData';
+import { BUSINESS_INFO, HERO_STUDIO_IMAGE } from '../data/servicesData';
 import { EASE_CINEMATIC, MagneticButton, RevealBlock, WordReveal } from './MotionPrimitives';
 
 export const HeroSection: React.FC = () => {
@@ -164,7 +164,7 @@ export const HeroSection: React.FC = () => {
               >
                 {!imgFailed ? (
                   <img
-                    src={HERO_IMAGE}
+                    src={HERO_STUDIO_IMAGE}
                     alt="Modern 4K LED television display in precision architectural studio"
                     referrerPolicy="no-referrer"
                     onError={() => setImgFailed(true)}
